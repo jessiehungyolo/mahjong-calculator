@@ -134,6 +134,7 @@ export class Table {
             <strong>${WINDS[game.roundWind]}風${WINDS[game.dealer]}局</strong>
             <span>${game.streak > 0 ? `連${game.streak}` : '&nbsp;'}</span>
             <span>剩 ${game.tilesLeft} 張</span>
+            <a href="./">算台</a>
           </div>
         </section>
         <section class="me ${this.isActive(HUMAN) ? 'active' : ''}">

@@ -1,0 +1,34 @@
+.calc { --t: 32px; max-width: 960px; margin: 0 auto; padding: 12px 12px 40px; }
+.calc header, .calc .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.calc h1 { margin: 0; font-size: 22px; }
+.calc h2 { margin: 0; font-size: 15px; }
+.calc a, .info a { color: #ffd34d; }
+.info { white-space: nowrap; }
+.info a { font-size: 13px; }
+.calc section { display: grid; gap: 10px; margin-top: 12px; padding: 12px; border-radius: 12px; background: #0004; }
+.calc .hint { margin: 0; font-size: 13px; opacity: .8; }
+.calc .summary { position: sticky; z-index: 1; top: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; min-height: 64px; background: #12281f; box-shadow: 0 4px 14px #0006; }
+.summary strong { font-size: 30px; color: #ffd34d; }
+.wait, .pick { padding: 0; border: 0; border-radius: 5px; background: none; cursor: pointer; }
+.wait { display: grid; justify-items: center; gap: 4px; }
+.tiles { display: flex; flex-wrap: wrap; gap: 6px 4px; }
+.tiles.mine { min-height: 46px; align-items: center; }
+.pick.meld { display: flex; gap: 1px; margin-right: 6px; }
+.pick[aria-pressed="true"] .tile { outline: 3px solid #ffd34d; }
+.pick:disabled { opacity: .3; cursor: default; }
+.picker { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px 4px; }
+.picker .tile { display: block; width: 100%; }
+.choices { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.choice { min-width: 44px; min-height: 44px; padding: 6px 12px; border: 1px solid #fff4; border-radius: 10px; background: #12281f; cursor: pointer; }
+.choice[aria-pressed="true"] { border-color: #ffd34d; background: #ffd34d; color: #1b2a22; font-weight: 700; }
+.choice:disabled { opacity: .4; cursor: default; }
+.field { display: flex; align-items: center; gap: 12px; }
+.field output { min-width: 28px; text-align: center; font-size: 18px; }
+.list { margin: 0; padding: 0; list-style: none; font-variant-numeric: tabular-nums; }
+.list li { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #fff2; }
+.stakes, .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px 16px; }
+.rules { margin: 10px 0; }
+.number { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 14px; }
+.number input { width: 72px; min-height: 40px; padding: 4px 8px; border: 1px solid #fff4; border-radius: 8px; background: #12281f; color: inherit; font-size: 16px; }
+.calc summary { min-height: 40px; align-content: center; cursor: pointer; font-weight: 700; }
+@media (min-width: 800px) { .columns { display: grid; grid-template-columns: 1.1fr 1fr; gap: 12px; align-items: start; } }
